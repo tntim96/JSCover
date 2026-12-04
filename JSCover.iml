@@ -32,24 +32,26 @@
       <sourceFolder url="file://$MODULE_DIR$/src/test-integration/resources" type="java-test-resource" />
       <sourceFolder url="file://$MODULE_DIR$/src/test/java" isTestSource="true" />
       <sourceFolder url="file://$MODULE_DIR$/src/test/resources" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/target/generated-sources/annotations" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/target/generated-test-sources/test-annotations" isTestSource="true" generated="true" />
       <excludeFolder url="file://$MODULE_DIR$/target" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
-    <orderEntry type="library" name="Maven: com.google.javascript:closure-compiler:v20261116" level="project" />
+    <orderEntry type="library" name="Maven: com.google.javascript:closure-compiler:v20261202" level="project" />
     <orderEntry type="library" name="Maven: com.google.code.gson:gson:2.15.0" level="project" />
     <orderEntry type="library" name="Maven: com.google.errorprone:error_prone_annotations:2.50.0" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit:5.8.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit:5.9.0" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: org.apache.httpcomponents:httpmime:4.5.14" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: org.apache.httpcomponents:httpclient:4.5.14" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: org.apache.httpcomponents:httpcore:4.4.16" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: commons-codec:commons-codec:1.11" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit-core-js:5.8.0" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:neko-htmlunit:5.8.0" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit-cssparser:5.8.0" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit-xpath:5.8.0" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit-csp:5.8.0" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit-websocket-client:5.8.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit-core-js:5.9.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:neko-htmlunit:5.9.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit-cssparser:5.9.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit-xpath:5.9.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit-csp:5.9.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.htmlunit:htmlunit-websocket-client:5.9.0" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: org.apache.commons:commons-lang3:3.22.0" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: commons-io:commons-io:2.22.0" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: commons-logging:commons-logging:1.4.0" level="project" />
@@ -67,12 +69,11 @@
     <orderEntry type="library" scope="TEST" name="Maven: org.junit.platform:junit-platform-engine:6.1.3" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: org.apiguardian:apiguardian-api:1.1.2" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: org.jspecify:jspecify:1.0.0" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: org.mockito:mockito-junit-jupiter:5.24.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.mockito:mockito-core:5.25.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: net.bytebuddy:byte-buddy:1.18.17" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: net.bytebuddy:byte-buddy-agent:1.18.17" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.mockito:mockito-junit-jupiter:5.25.0" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: org.assertj:assertj-core:3.27.7" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: net.bytebuddy:byte-buddy:1.18.3" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: org.mockito:mockito-core:5.24.0" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: net.bytebuddy:byte-buddy-agent:1.17.7" level="project" />
-    <orderEntry type="library" scope="TEST" name="Maven: org.objenesis:objenesis:3.3" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: org.jacoco:org.jacoco.ant:0.8.16" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: org.jacoco:org.jacoco.core:0.8.16" level="project" />
     <orderEntry type="library" scope="TEST" name="Maven: org.ow2.asm:asm:9.11.1" level="project" />
