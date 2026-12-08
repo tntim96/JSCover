@@ -68,7 +68,7 @@
         <dependency>
             <groupId>com.google.javascript</groupId>
             <artifactId>closure-compiler</artifactId>
-            <version>v20261202</version>
+            <version>v20261206</version>
         </dependency>
         <dependency>
             <groupId>com.google.code.gson</groupId>
