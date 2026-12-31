@@ -1,4 +1,4 @@
-2.0.24 / 2026-??-??
+2.0.24 / 2027-01-01
 ==================
  * Upgrade closure-compiler v20260128 to v20261216, Rhino 1.9.0 to 1.9.3, GSON 2.13.2 to 2.15.0
  * Internal: Mockito 5.20.0 to 5.25.0, JUnit 4.13.2 to JUnit 6.1.0, Hamcrest 3.0 to AssertJ 3.27.7
